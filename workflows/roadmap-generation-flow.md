@@ -168,6 +168,10 @@ execution:
     prompt: "dedup-and-merge"
     step_type: "synthesis"
     output: { name: "merged_roadmap", type: "text" }
+    bindings:
+      source_items:
+        from_step: "Roadmap Assembly"
+        field: output
   - skill: "language-polish"
     prompt: "polish-language"
     step_type: "content"
